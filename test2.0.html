@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<div class="profile-container">
+    <style>
+        .profile-container {
+    width: 700px;
+    background: #fff;
+    padding: 20px;
+    border-radius: 20px;
+    display: grid;
+    grid-template-columns: 1fr 1.5fr 1fr; /* 3 columns */
+    align-items: center;
+    gap: 20px;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Column 1: Profile Photo */
+.avatar {
+    width: 120px;
+    border-radius: 15px;
+}
+
+/* Column 2: Name + Email */
+.username {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.email {
+    margin: 5px 0 0 0;
+    color: #777;
+}
+
+/* Column 3: Social Icons */
+.col-3 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 130px;
+}
+
+.top-icons {
+    display: flex;
+    gap: 10px;
+}
+
+.top-icons img,
+.bottom-icon img {
+    width: 35px;
+    height: 35px;
+}
+
+    </style>
+    </head>
+
+    <body>
+        <!-- COLUMN 1: PROFILE PHOTO -->
+        <div class="col col-1">
+            <img src="images/profile.png" class="avatar" alt="Profile">
+        </div>
+    
+        <!-- COLUMN 2: NAME & EMAIL -->
+        <div class="col col-2">
+            <h2 class="username">Felicia</h2>
+            <p class="email">felicia@example.com</p>
+        </div>
+    
+        <!-- COLUMN 3: SOCIAL ICONS -->
+        <div class="col col-3">
+    
+            <div class="top-icons">
+                <img src="images/icon1.png" alt="">
+                <img src="images/icon2.png" alt="">
+            </div>
+    
+            <div class="bottom-icon">
+                <img src="images/icon3.png" alt="">
+            </div>
+    
+        </div>
+    
+    </div>
+    , initial-scale=1.0">
+        <title>Document</title>
+    
+</body>
+</html>
+
+/*
+.gallery img:hover {
+  transform: scale(1.05);
+  width: 20%;
+  height: 20%;
+  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+}
+.gallery video:hover {
+  transform: scale(1.50);
+  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+  transition: 800ms; */
